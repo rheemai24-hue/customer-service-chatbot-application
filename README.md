@@ -57,15 +57,4 @@ Example response:
 }
 ```
 
-## Push to GitHub
-
-```bash
-git init
-git add .
-git commit -m "Create Flask customer service chatbot"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
-git push -u origin main
-```
-
 Replace `YOUR_USERNAME` and `YOUR_REPOSITORY` with your GitHub account and repository name.
